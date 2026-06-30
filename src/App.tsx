@@ -1,4 +1,4 @@
-import React, { useRef } from 'react';
+import { useRef } from 'react';
 import { HeroSection } from './components/HeroSection';
 import { LetterSection } from './components/LetterSection';
 import { MemoriesSection } from './components/MemoriesSection';
